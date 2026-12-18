@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nutech Investigations &amp; Security | PSIRA-Accredited Guarding, Investigations &amp; VIP Protection</title>
+<meta name="claude:search" content="A dark, modern one-page website mock-up for a South African security company, with services, vehicle tracking, VIP close protection, polygraph testing, vetting and an enquiry form. Blue and lime green brand colours with a shield logo. Also a security company landing page or business website redesign.">
+<meta name="description" content="Nutech Investigations & Security (Pty) Ltd is a PSIRA-accredited, Black-empowered security company offering guarding, investigations, polygraphs, VIP close protection, vehicle tracking and a 24-hour control room.">
+<meta property="og:title" content="Nutech Investigations & Security — Security as it should be">
+<meta property="og:description" content="PSIRA-accredited guarding, investigations, polygraphs, VIP protection and vehicle tracking, backed by a 24-hour control room.">
+<meta property="og:image" content="assets/nutech-logo.png">
+<meta name="theme-color" content="#070c18">
+<link rel="icon" href="assets/nutech-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SecurityService",
+  "name": "Nutech Investigations & Security (Pty) Ltd",
+  "url": "https://www.nutechsecurity.co.za/",
+  "logo": "https://www.nutechsecurity.co.za/assets/nutech-logo.png",
+  "telephone": "+27310545965",
+  "email": "info@nutechsecurity.co.za",
+  "slogan": "Security as it should be",
+  "openingHours": "Mo-Su 00:00-23:59",
+  "address": {"@type": "PostalAddress", "addressLocality": "Prospecton, Durban", "postalCode": "4133", "addressRegion": "KwaZulu-Natal", "addressCountry": "ZA"},
+  "geo": {"@type": "GeoCoordinates", "latitude": -30.002217, "longitude": 30.930679}
+}
+</script>
+<style>
+:root{
+  --bg:#070c18; --bg2:#0b1324; --panel:#0f1a31; --line:rgba(255,255,255,.08);
+  --blue:#1f56e0; --blue2:#3b74ff; --lime:#3ee25a; --lime2:#7cff8f;
+  --text:#e8edf7; --muted:#9aa8c3; --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Impact,sans-serif;letter-spacing:.5px;line-height:1.08;text-transform:uppercase}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--lime)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--lime)}
+.section{padding:110px 0;position:relative}
+.section-head{max-width:720px;margin-bottom:56px}
+.section-head h2{font-size:clamp(2.2rem,4.6vw,3.4rem);margin:14px 0 16px}
+.section-head p{color:var(--muted);font-size:1.07rem}
+.center{text-align:center;margin-inline:auto}
+.center .eyebrow::after{content:"";width:28px;height:2px;background:var(--lime)}
+.btn{background:transparent;display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:.95rem;transition:.25s;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn svg{width:18px;height:18px}
+.btn-lime{background:var(--lime);color:#04140a;box-shadow:0 10px 30px -10px rgba(62,226,90,.7)}
+.btn-lime:hover{background:var(--lime2);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.25);color:#fff}
+.btn-ghost:hover{border-color:var(--blue2);background:rgba(59,116,255,.12)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue2)}
+
+/* top bar */
+.topbar{background:#040812;border-bottom:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+.topbar a:hover{color:var(--lime)}
+.topbar .live{display:inline-flex;align-items:center;gap:8px;color:#cfe;font-weight:600}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 rgba(62,226,90,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(62,226,90,0)}100%{box-shadow:0 0 0 0 rgba(62,226,90,0)}}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(7,12,24,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:.3s}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:54px;width:auto}
+.brand b{font-family:"Barlow Condensed";font-size:1.55rem;letter-spacing:1px;display:block;line-height:1}
+.brand small{font-size:.68rem;letter-spacing:2.4px;color:var(--lime);font-weight:700;text-transform:uppercase}
+nav ul{display:flex;gap:30px;list-style:none}
+nav a{font-size:.9rem;font-weight:600;color:#c8d2e6;position:relative;padding:6px 0}
+nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--lime);transition:.25s}
+nav a:hover{color:#fff}nav a:hover::after{width:100%}
+.head-cta{display:flex;align-items:center;gap:14px}
+.menu-btn{display:none;background:none;border:0;color:#fff;cursor:pointer}
+.menu-btn svg{width:30px;height:30px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:90px 0 120px;background:
+ radial-gradient(900px 500px at 85% 20%,rgba(31,86,224,.35),transparent 60%),
+ radial-gradient(700px 400px at 10% 90%,rgba(62,226,90,.12),transparent 60%),var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 70% 40%,#000 20%,transparent 70%);opacity:.6}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.hero h1{font-size:clamp(3rem,7vw,5.6rem);margin:20px 0 22px}
+.hero h1 span{background:linear-gradient(90deg,var(--lime),#b6ffbf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.16rem;color:#b9c4da;max-width:560px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin:34px 0 40px}
+.hero-points{display:flex;gap:26px;flex-wrap:wrap;color:#c8d2e6;font-size:.9rem;font-weight:600}
+.hero-points div{display:flex;align-items:center;gap:8px}
+.hero-points svg{width:18px;height:18px;color:var(--lime)}
+.shield-stage{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.ring{position:absolute;border-radius:50%;border:1px solid rgba(59,116,255,.35)}
+.ring.r1{inset:4%}.ring.r2{inset:16%;border-color:rgba(62,226,90,.3)}.ring.r3{inset:28%}
+.sweep{position:absolute;inset:4%;border-radius:50%;background:conic-gradient(from 0deg,rgba(62,226,90,.35),transparent 25%);animation:spin 6s linear infinite;mask:radial-gradient(circle,transparent 0 0,#000 1%)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.shield-stage img{position:relative;width:52%;filter:drop-shadow(0 25px 50px rgba(31,86,224,.55)) drop-shadow(0 0 30px rgba(62,226,90,.25));animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+.badge-float{position:absolute;background:rgba(15,26,49,.92);border:1px solid var(--line);border-radius:14px;padding:12px 16px;display:flex;gap:12px;align-items:center;font-size:.82rem;box-shadow:0 20px 40px -20px #000;backdrop-filter:blur(8px)}
+.badge-float b{display:block;font-size:.95rem;color:#fff}
+.badge-float span{color:var(--muted)}
+.badge-float .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(62,226,90,.14);color:var(--lime)}
+.badge-float .ic svg{width:20px;height:20px}
+.bf1{top:8%;left:-4%}.bf2{bottom:10%;right:-4%}
+.bf2 .ic{background:rgba(59,116,255,.18);color:var(--blue2)}
+
+/* trust strip */
+.trust{background:linear-gradient(90deg,var(--blue),#1740b3);position:relative;z-index:2}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust .item{padding:28px 22px;display:flex;gap:14px;align-items:center;border-right:1px solid rgba(255,255,255,.15)}
+.trust .item:last-child{border-right:0}
+.trust svg{width:34px;height:34px;flex:none;color:var(--lime2)}
+.trust b{font-family:"Barlow Condensed";font-size:1.35rem;text-transform:uppercase;letter-spacing:.5px;display:block;line-height:1.1}
+.trust span{font-size:.82rem;color:#d6e0ff}
+
+/* services */
+.services{background:var(--bg2)}
+.svc-group{margin-bottom:46px}
+.svc-group h3{font-size:1.25rem;color:var(--muted);letter-spacing:2px;margin-bottom:18px;display:flex;align-items:center;gap:14px}
+.svc-group h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:.3s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-6px);border-color:rgba(62,226,90,.4);box-shadow:0 30px 60px -30px rgba(31,86,224,.6)}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--blue2),var(--lime));transform:scaleX(0);transform-origin:left;transition:.35s}
+.card:hover::before{transform:scaleX(1)}
+.card .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(31,86,224,.3),rgba(62,226,90,.15));color:var(--lime);margin-bottom:18px}
+.card .ic svg{width:26px;height:26px}
+.card h4{font-size:1.45rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.93rem}
+
+/* feature blocks */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.feature + .feature{margin-top:110px}
+.feature.rev .f-visual{order:2}
+.f-visual{background:linear-gradient(160deg,#10204a,#0a1226);border:1px solid var(--line);border-radius:24px;padding:34px;position:relative;overflow:hidden;min-height:360px}
+.f-text h2{font-size:clamp(2rem,4vw,3rem);margin:14px 0 16px}
+.f-text p{color:var(--muted);margin-bottom:16px}
+.checks{list-style:none;display:grid;gap:12px;margin:22px 0 28px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.checks svg{width:22px;height:22px;flex:none;color:var(--lime);margin-top:1px}
+blockquote{border-left:3px solid var(--lime);padding:6px 0 6px 18px;font-family:"Barlow Condensed";font-size:1.7rem;text-transform:uppercase;color:#fff;margin:22px 0}
+
+/* tracking mock */
+.map{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1px);background-size:18px 18px}
+.route{position:absolute;inset:0;width:100%;height:100%}
+.route path{fill:none;stroke:var(--lime);stroke-width:3;stroke-dasharray:8 8;animation:dash 2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-32}}
+.track-card{position:relative;background:rgba(7,12,24,.85);border:1px solid var(--line);border-radius:16px;padding:18px 20px;max-width:270px;margin-left:auto;margin-top:150px;backdrop-filter:blur(6px)}
+.track-card .row{display:flex;justify-content:space-between;font-size:.85rem;padding:6px 0;border-bottom:1px dashed var(--line)}
+.track-card .row:last-child{border:0}
+.track-card .row span{color:var(--muted)}
+.track-card h5{font-family:"Barlow Condensed";font-size:1.2rem;text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.car{position:absolute;width:18px;height:18px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 6px rgba(62,226,90,.25),0 0 25px var(--lime);offset-path:path("M40 300 C 120 220, 180 260, 240 170 S 360 90, 440 70");animation:drive 7s ease-in-out infinite alternate}
+@keyframes drive{from{offset-distance:0%}to{offset-distance:100%}}
+
+/* VIP */
+.vip-visual{display:grid;place-items:center;text-align:center}
+.vip-visual .big{font-family:"Barlow Condensed";font-size:clamp(2.6rem,5vw,4rem);text-transform:uppercase;line-height:1;color:#fff}
+.vip-visual .big em{font-style:normal;color:var(--lime)}
+.vip-visual .tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:28px}
+.tag{border:1px solid var(--line);background:rgba(255,255,255,.04);border-radius:999px;padding:8px 14px;font-size:.82rem;color:#cdd7ea}
+
+/* polygraph stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px;text-align:center}
+.stat b{font-family:"Barlow Condensed";font-size:3.6rem;color:var(--lime);display:block;line-height:1}
+.stat span{color:var(--muted);font-size:.92rem}
+
+/* ops */
+.ops{background:var(--bg2)}
+.risk-list{columns:2;column-gap:28px;list-style:none}
+.risk-list li{break-inside:avoid;padding:11px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;color:#cdd7ea;font-size:.94rem}
+.risk-list li::before{content:"";width:8px;height:8px;margin-top:9px;flex:none;border-radius:2px;background:var(--blue2);transform:rotate(45deg)}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:"Barlow Condensed";font-size:3.4rem;font-weight:800;color:transparent;-webkit-text-stroke:1.5px rgba(62,226,90,.6);position:absolute;top:14px;right:22px}
+.step h4{font-size:1.4rem;margin-bottom:8px;max-width:80%}
+.step p{color:var(--muted);font-size:.93rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:start}
+.owned{display:flex;gap:20px;align-items:center;background:linear-gradient(120deg,rgba(62,226,90,.12),rgba(31,86,224,.15));border:1px solid rgba(62,226,90,.3);border-radius:var(--radius);padding:24px;margin:28px 0}
+.owned b{font-family:"Barlow Condensed";font-size:3.4rem;color:var(--lime);line-height:1}
+.mvv{display:grid;gap:18px}
+.mvv .card h4{display:flex;align-items:center;gap:10px}
+.mvv ul{list-style:none;color:var(--muted);font-size:.93rem;display:grid;gap:8px;margin-top:6px}
+.mvv li{padding-left:18px;position:relative}
+.mvv li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;background:var(--lime);border-radius:50%}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.person{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px;text-align:left}
+.person .av{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--lime));font-family:"Barlow Condensed";font-weight:800;font-size:1.3rem;color:#fff;margin-bottom:16px}
+.person h4{font-size:1.35rem}
+.person .role{font-size:.75rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--lime);font-weight:700;margin-bottom:14px}
+.person a{display:flex;gap:8px;align-items:center;font-size:.88rem;color:#cdd7ea;padding:3px 0;word-break:break-all}
+.person a:hover{color:var(--lime)}
+.person a svg{width:15px;height:15px;flex:none;color:var(--muted)}
+
+/* contact */
+.contact{background:radial-gradient(800px 400px at 90% 10%,rgba(31,86,224,.25),transparent 60%),var(--bg2)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px}
+.control{background:linear-gradient(140deg,var(--blue),#122f86);border-radius:24px;padding:36px;position:relative;overflow:hidden}
+.control::after{content:"";position:absolute;right:-60px;bottom:-60px;width:240px;height:240px;border-radius:50%;border:40px solid rgba(255,255,255,.06)}
+.control h3{font-size:2rem;margin:10px 0}
+.control .num{font-family:"Barlow Condensed";font-size:clamp(2.4rem,5vw,3.4rem);font-weight:800;color:#fff;display:block;margin:6px 0 18px}
+.control p{color:#d6e0ff}
+.control .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;position:relative;z-index:1}
+form{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:36px}
+form h3{font-size:1.9rem;margin-bottom:6px}
+form > p{color:var(--muted);margin-bottom:24px;font-size:.93rem}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fields .full{grid-column:1/-1}
+label{display:block;font-size:.8rem;font-weight:600;color:#c8d2e6;margin-bottom:7px}
+input,select,textarea{width:100%;background:#0a1324;border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:13px 15px;color:#fff;font:inherit;font-size:.95rem;transition:.2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--lime);box-shadow:0 0 0 3px rgba(62,226,90,.18)}
+textarea{min-height:120px;resize:vertical}
+.form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.form-note{font-size:.8rem;color:var(--muted);margin-top:14px}
+.err{color:#ff8a8a;font-size:.85rem;margin-top:10px;display:none}
+
+/* footer */
+footer{background:#040812;border-top:1px solid var(--line);padding:70px 0 30px;color:var(--muted);font-size:.9rem}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:46px}
+footer h5{font-family:"Barlow Condensed";color:#fff;font-size:1.15rem;text-transform:uppercase;letter-spacing:1px;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:var(--lime)}
+.foot-brand img{height:90px;margin-bottom:16px}
+.copy{border-top:1px solid var(--line);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem}
+
+/* floating whatsapp */
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);transition:.25s}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:32px;height:32px;color:#fff}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* photos */
+.hero{background:linear-gradient(90deg,rgba(7,12,24,.97) 0%,rgba(7,12,24,.88) 45%,rgba(7,12,24,.72) 100%),url(assets/armed-protection.jpg) center/cover no-repeat}
+.partners{background:#f4f6fb;color:#0b1324;padding:34px 0}
+.partners .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.partners p{font-family:"Barlow Condensed";font-size:1.4rem;text-transform:uppercase;font-weight:700;max-width:260px;line-height:1.1}
+.partners .logos{display:flex;gap:46px;align-items:center;flex-wrap:wrap}
+.partners img{height:74px;width:auto;mix-blend-mode:multiply}
+.photo-bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.35}
+.photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);position:relative}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 18px 14px;background:linear-gradient(transparent,rgba(4,8,18,.92));font-size:.85rem;font-weight:600}
+.poly-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:stretch}
+.poly-grid .stats{grid-template-columns:1fr;margin:0}
+.photo-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:24px}
+.photo-row .photo{aspect-ratio:16/8}
+.map-wrap{margin-top:40px;display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:stretch}
+.map-wrap iframe{width:100%;height:100%;min-height:320px;border:0;border-radius:24px;filter:grayscale(.2) contrast(1.05);background:#0f1a31}
+.addr{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:32px}
+.addr h3{font-size:1.8rem;margin-bottom:14px}
+.addr .line{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);color:#cdd7ea}
+.addr .line:last-of-type{border:0}
+.addr svg{width:20px;height:20px;flex:none;color:var(--lime);margin-top:3px}
+
+/* responsive */
+@media (max-width:1050px){
+  .poly-grid,.map-wrap{grid-template-columns:1fr}
+  nav{position:fixed;inset:78px 0 auto 0;background:rgba(7,12,24,.98);border-bottom:1px solid var(--line);padding:20px 4%;display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:6px}
+  nav a{display:block;padding:12px 0;font-size:1.05rem}
+  .menu-btn{display:block}
+  .head-cta .btn{display:none}
+  .hero .wrap,.feature,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .feature.rev .f-visual{order:0}
+  .shield-stage{max-width:420px;margin:auto}
+  .g4,.team{grid-template-columns:repeat(2,1fr)}
+  .g3,.steps{grid-template-columns:repeat(2,1fr)}
+  .trust .wrap{grid-template-columns:repeat(2,1fr)}
+  .trust .item:nth-child(2){border-right:0}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .section{padding:80px 0}
+  .topbar .hide-sm{display:none}
+  .photo-row,.g3,.g4,.g2,.steps,.team,.stats,.trust .wrap,.fields,.foot{grid-template-columns:1fr}
+  .trust .item{border-right:0;border-bottom:1px solid rgba(255,255,255,.15)}
+  .risk-list{columns:1}
+  .bf1{left:0}.bf2{right:0}
+  .brand b{font-size:1.25rem}.brand img{height:46px}
+  form,.control{padding:26px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".35"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20V8l6 4V8l6 4V4h8v16H2z"/><path d="M17 16h1M12 16h1M7 16h1"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+  <symbol id="i-guard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="4"/><path d="M5 22v-2a7 7 0 0 1 14 0v2"/><path d="M8 4.5h8"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 12h.01M18 12h.01"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-5l2-5h14l2 5v5h-2"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/><path d="M5 12h14"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h14l4-3v12l-4-3H2z"/><path d="M6 13v6h4"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-radio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19.1 4.9a10 10 0 0 1 0 14.2M4.9 19.1a10 10 0 0 1 0-14.2"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-4.1-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.5c1.9.8 2.6.9 3.6.8a3 3 0 0 0 2-1.4 2.4 2.4 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4zM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.4-1.7a11.8 11.8 0 0 0 5.6 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></symbol>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="live"><span class="dot"></span> 24-Hour Control Room: <a href="tel:+27310545965">031 054 5965</a></span>
+    <span class="hide-sm"><a href="mailto:info@nutechsecurity.co.za">info@nutechsecurity.co.za</a> &nbsp;·&nbsp; PSIRA Accredited</span>
+  </div>
+</div>
+
+<header id="top">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Nutech Investigations &amp; Security home">
+      <img src="assets/nutech-logo.png" alt="Nutech Investigations &amp; Security logo">
+      <div><b>NUTECH</b><small>Investigations &amp; Security</small></div>
+    </a>
+    <nav id="nav">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#tracking">Vehicle Tracking</a></li>
+        <li><a href="#vip">VIP Protection</a></li>
+        <li><a href="#vetting">Our People</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="head-cta">
+      <a href="#contact" class="btn btn-lime">Request a Quote</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">PSIRA Accredited · Black Empowered</span>
+      <h1>Security<br>as it <span>should be.</span></h1>
+      <p class="lead">Guarding, investigations, polygraphs, VIP close protection and vehicle tracking from one disciplined team, backed by a 24-hour radio control room.</p>
+      <div class="cta">
+        <a href="tel:+27310545965" class="btn btn-lime"><svg><use href="#i-phone"/></svg> Call 24/7: 031 054 5965</a>
+        <a href="#contact" class="btn btn-ghost">Request a Security Assessment</a>
+      </div>
+      <div class="hero-points">
+        <div><svg><use href="#i-check"/></svg> Vetted &amp; PSIRA-registered officers</div>
+        <div><svg><use href="#i-check"/></svg> Armed &amp; unarmed guarding</div>
+        <div><svg><use href="#i-check"/></svg> Site-specific training</div>
+      </div>
+    </div>
+    <div class="shield-stage reveal">
+      <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+      <div class="sweep"></div>
+      <img src="assets/nutech-logo.png" alt="Nutech shield">
+      <div class="badge-float bf1"><div class="ic"><svg><use href="#i-radio"/></svg></div><div><b>24-Hour Control</b><span>Radio room always manned</span></div></div>
+      <div class="badge-float bf2"><div class="ic"><svg><use href="#i-car"/></svg></div><div><b>Live Tracking</b><span>Updates every 30–60 sec</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="trust">
+  <div class="wrap">
+    <div class="item"><svg><use href="#i-award"/></svg><div><b>PSIRA Accredited</b><span>Registered security provider</span></div></div>
+    <div class="item"><svg><use href="#i-users"/></svg><div><b>60% Black-Female Owned</b><span>Black-empowered company</span></div></div>
+    <div class="item"><svg><use href="#i-clock"/></svg><div><b>24/7 Control Room</b><span>Patrols &amp; radio control</span></div></div>
+    <div class="item"><svg><use href="#i-pulse"/></svg><div><b>48-Hour Polygraph</b><span>Written results to clients</span></div></div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<section class="partners">
+  <div class="wrap">
+    <p>Accredited &amp; approved</p>
+    <div class="logos">
+      <img src="assets/logo-psira.png" alt="PSIRA, Private Security Industry Regulatory Authority">
+      <img src="assets/logo-nojack.png" alt="NoJack Vehicle Tracking">
+      <img src="assets/logo-vesa.png" alt="VESA approved">
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Complete protection under one shield</h2>
+      <p>From the gate at your warehouse to the car your executive travels in, Nutech covers people, property, assets and information with services built around each client's site and risks.</p>
+    </div>
+
+    <div class="svc-group reveal">
+      <h3>Guarding &amp; Site Security</h3>
+      <div class="grid g4">
+        <div class="card"><div class="ic"><svg><use href="#i-building"/></svg></div><h4>Commercial</h4><p>Offices, retail and business premises, including opening and closing of business and access control.</p></div>
+        <div class="card"><div class="ic"><svg><use href="#i-factory"/></svg></div><h4>Industrial</h4><p>Warehouse and industrial security with receiving, dispatch and returns checkers to reduce shrinkage.</p></div>
+        <div class="card"><div class="ic"><svg><use href="#i-home"/></svg></div><h4>Residential</h4><p>Protection for homes, complexes and neighbourhood watch programmes.</p></div>
+        <div class="card"><div class="ic"><svg><use href="#i-guard"/></svg></div><h4>Armed &amp; Unarmed Guarding</h4><p>On-site, school and event guarding, guard-on-call, surveillance and loss control management.</p></div>
+      </div>
+    </div>
+
+    <div class="svc-group reveal">
+      <h3>Protection &amp; Transit</h3>
+      <div class="grid g3">
+        <div class="card"><div class="ic"><svg><use href="#i-star"/></svg></div><h4>VIP Close Protection</h4><p>Trained Close Protection Officers (CPOs) for executives, travellers, entertainers and families.</p></div>
+        <div class="card"><div class="ic"><svg><use href="#i-truck"/></svg></div><h4>Asset in Transit</h4><p>Protection for high-value goods and assets on the move.</p></div>
+        <div class="card"><div class="ic"><svg><use href="#i-cash"/></svg></div><h4>Cash in Transit</h4><p>Secure movement of cash for businesses.</p></div>
+      </div>
+    </div>
+
+    <div class="svc-group reveal">
+      <h3>Investigations &amp; Integrity</h3>
+      <div class="grid g3">
+        <div class="card"><div class="ic"><svg><use href="#i-search"/></svg></div><h4>Investigations</h4><p>Identification and infiltration of crime in your business, including undercover agents and weekly progress reports.</p></div>
+        <div class="card"><div class="ic"><svg><use href="#i-pulse"/></svg></div><h4>Polygraphs</h4><p>Computerised polygraph testing for pre-employment vetting, staff integrity and specific crime investigations.</p></div>
+        <div class="card"><div class="ic"><svg><use href="#i-lock"/></svg></div><h4>Information Security</h4><p>Debugging and counter corporate espionage: searching for telephone and eavesdropping devices.</p></div>
+      </div>
+    </div>
+
+    <div class="svc-group reveal" style="margin-bottom:0">
+      <h3>Technology &amp; Response</h3>
+      <div class="grid g3">
+        <div class="card"><div class="ic"><svg><use href="#i-car"/></svg></div><h4>Vehicle Tracking &amp; Recovery</h4><p>Live tracking with national coverage and dedicated recovery teams.</p></div>
+        <div class="card"><div class="ic"><svg><use href="#i-cam"/></svg></div><h4>CCTV &amp; Gate Automation</h4><p>Camera surveillance and automated gate systems for homes and businesses.</p></div>
+        <div class="card"><div class="ic"><svg><use href="#i-bell"/></svg></div><h4>Alarm Monitoring &amp; Armed Response</h4><p>Alarm signals monitored around the clock, with armed response.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="tracking">
+  <div class="wrap">
+    <div class="feature">
+      <div class="f-visual reveal" aria-hidden="true">
+        <div class="photo-bg" style="background-image:url(assets/tracking-road.jpg)"></div>
+        <div class="map"></div>
+        <svg class="route" viewBox="0 0 480 360" preserveAspectRatio="none"><path d="M40 300 C 120 220, 180 260, 240 170 S 360 90, 440 70"/></svg>
+        <div class="car"></div>
+        <div class="track-card">
+          <h5><span class="dot"></span> Vehicle Live</h5>
+          <div class="row"><span>Update interval</span><b>30–60 sec</b></div>
+          <div class="row"><span>Coverage</span><b>National</b></div>
+          <div class="row"><span>Battery backup</span><b>Self-powered</b></div>
+          <div class="row"><span>Recovery</span><b>Dedicated team</b></div>
+        </div>
+      </div>
+      <div class="f-text reveal">
+        <span class="eyebrow">Vehicle Tracking</span>
+        <h2>Know where your vehicles are. Get them back if they're taken.</h2>
+        <p>Our NoJack Tracer system is built for passenger cars, delivery vehicles and motorcycles. Watch live updates in your web browser and pull journey reports at the press of a button.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg> Trips, start and stop times, locations and speed, including over-speeding alerts</li>
+          <li><svg><use href="#i-check"/></svg> VESA approved, with self-powered battery backup</li>
+          <li><svg><use href="#i-check"/></svg> National coverage and dedicated recovery teams</li>
+          <li><svg><use href="#i-check"/></svg> Need more later? The same unit can be moved to a bigger platform, with no new device to fit</li>
+        </ul>
+        <a href="#contact" class="btn btn-blue" data-service="Vehicle Tracking &amp; Recovery">Get Tracking Pricing</a>
+      </div>
+    </div>
+
+    <div class="feature rev" id="vip">
+      <div class="f-visual vip-visual reveal">
+        <div class="photo-bg" style="background-image:url(assets/vip-escort.jpg);opacity:.3"></div>
+        <div style="position:relative">
+          <div class="big">Always present.<br><em>Seldom noticed.</em></div>
+          <div class="tags">
+            <span class="tag">Threat assessments</span><span class="tag">Route reconnaissance</span><span class="tag">Advance preparation</span><span class="tag">Hotel &amp; residence security</span><span class="tag">Corporate events</span><span class="tag">Counter-espionage sweeps</span>
+          </div>
+        </div>
+      </div>
+      <div class="f-text reveal">
+        <span class="eyebrow">VIP Close Protection</span>
+        <h2>Executive protection, not bodyguards in sunglasses</h2>
+        <p>Strikes, unrest, protests and crime all raise the risk for executives, travellers, entertainers and families. Our Close Protection Officers rely on planning and conflict avoidance, not force for show.</p>
+        <p>Transport, routes and destinations are analysed, risks are identified, and a plan is in place before your principal steps out.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg> Top-quality close protection, deployed to all areas</li>
+          <li><svg><use href="#i-check"/></svg> Event management, corporate events and conferences</li>
+          <li><svg><use href="#i-check"/></svg> Flexible options at competitive rates</li>
+        </ul>
+        <a href="#contact" class="btn btn-blue" data-service="VIP Close Protection">Plan a Protection Detail</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POLYGRAPH -->
+<section class="section ops" id="polygraph">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Polygraph Testing</span>
+      <h2>Protect your business from the inside</h2>
+      <p>Theft by staff and syndicates is one of the biggest hidden costs for retailers and warehouses. Computerised polygraph testing gives you fast, clear answers.</p>
+    </div>
+    <div class="poly-grid reveal">
+    <figure class="photo"><img src="assets/polygraph.jpg" alt="Computerised polygraph test in progress"><figcaption>Computerised polygraph testing</figcaption></figure>
+    <div class="stats">
+      <div class="stat"><b>24h</b><span>Verbal results to the client</span></div>
+      <div class="stat"><b>48h</b><span>Full written report</span></div>
+      <div class="stat"><b>3</b><span>Uses: pre-employment vetting, ongoing staff integrity, specific crime investigations</span></div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPERATIONS -->
+<section class="section" id="operations">
+  <div class="wrap">
+    <div class="feature">
+      <div class="f-text reveal">
+        <span class="eyebrow">Operations</span>
+        <h2>Every site gets a proper risk check</h2>
+        <p>When we take on a site, a trained consultant reviews your operating procedures and SHEQ matters, then gives you a written report with recommendations.</p>
+        <ul class="checks">
+          <li><svg><use href="#i-check"/></svg> 24-hour radio control room</li>
+          <li><svg><use href="#i-check"/></svg> 24-hour car patrol and bicycle patrol (where the contract needs it)</li>
+          <li><svg><use href="#i-check"/></svg> 24-hour access control and body searching</li>
+          <li><svg><use href="#i-check"/></svg> Regular inspections, ongoing training and emergency response drills</li>
+        </ul>
+      </div>
+      <div class="f-visual reveal" style="min-height:auto">
+        <figure class="photo" style="aspect-ratio:16/7;margin-bottom:22px"><img src="assets/anti-hijacking-unit.jpg" alt="Nutech anti-hijacking unit vehicles and officers" style="object-position:center 80%"><figcaption>Nutech anti-hijacking unit</figcaption></figure>
+        <h4 style="font-size:1.4rem;margin-bottom:12px">What we check on your site</h4>
+        <ul class="risk-list">
+          <li>Perimeter fence effectiveness</li>
+          <li>Number of entry gates</li>
+          <li>Vehicle and visitor movement</li>
+          <li>Staff entry and exit procedures</li>
+          <li>Fire-fighting equipment and drills</li>
+          <li>Evacuation procedures</li>
+          <li>Storage of flammables and chemicals</li>
+          <li>Immediate safety risks</li>
+          <li>Safety procedures and PPE</li>
+          <li>Loss control</li>
+          <li>Alcohol and drug monitoring</li>
+          <li>Environmental and political risks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VETTING & TRAINING -->
+<section class="section ops" id="vetting">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Our People</span>
+      <h2>No officer starts before they're cleared</h2>
+      <p>Security demands integrity. Every Nutech officer is security checked, fingerprinted, ID cleared and criminal-record vetted by SAPS before employment.</p>
+    </div>
+    <div class="photo-row reveal">
+      <figure class="photo"><img src="assets/training.jpg" alt="Security officers in a training session"><figcaption>Ongoing training</figcaption></figure>
+      <figure class="photo"><img src="assets/firearm-range.jpg" alt="Officers training at a firearm range"><figcaption>Firearm competency on the range</figcaption></figure>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><h4>Registration &amp; qualifications</h4><p>Proof of PSIRA registration and the training required by law.</p></div>
+      <div class="step"><h4>Aptitude &amp; references</h4><p>A 70% pass in the aptitude test, plus reference checks on past performance.</p></div>
+      <div class="step"><h4>Personal interview</h4><p>We test for the right calibre: initiative, discipline, shift work and handling pressure.</p></div>
+      <div class="step"><h4>You meet them first</h4><p>Clients can meet and evaluate candidates before they start on site.</p></div>
+      <div class="step"><h4>Site-specific training</h4><p>After basic training, officers are trained for your site's needs, with formal on-site induction.</p></div>
+      <div class="step"><h4>Ongoing integrity</h4><p>Periodic polygraph testing and roster rotation help prevent collusion and syndicates.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <span class="eyebrow">About Nutech</span>
+      <h2 style="font-size:clamp(2.2rem,4.6vw,3.4rem);margin:14px 0 18px">A true reflection of the new South Africa</h2>
+      <p style="color:var(--muted)">Nutech Investigations &amp; Security (Pty) Ltd is a PSIRA-accredited, South African, Black-empowered company that has grown into an efficient security company through commitment and service excellence. Our diverse personnel combine their skills to give our clients maximum value.</p>
+      <figure class="photo" style="aspect-ratio:16/7;margin-top:26px"><img src="assets/team.jpg" alt="The Nutech Investigations &amp; Security team with response vehicles" style="object-position:center 30%"><figcaption>The Nutech team</figcaption></figure>
+      <div class="owned">
+        <b>60%</b>
+        <div><strong>Black-female owned</strong><br><span style="color:var(--muted);font-size:.92rem">Proudly transformed, and committed to equal opportunity and development for all our employees.</span></div>
+      </div>
+      <p style="color:var(--muted)">We look after our people too: staff meetings, leave planning, appraisals, rewards, a fair promotion system, and rosters issued in advance. A cared-for team is a loyal, focused team on your site.</p>
+    </div>
+    <div class="mvv reveal">
+      <div class="card"><h4><svg width="22" height="22" style="color:var(--lime)"><use href="#i-shield"/></svg> Mission</h4>
+        <ul>
+          <li>Provide a security service with honour and dignity, through discipline, dedication, reliability, professionalism and dependability</li>
+          <li>Maintain customer satisfaction through high service levels</li>
+          <li>Promote equal and continuous personal development for all employees</li>
+          <li>Keep our commitment to clients with honesty</li>
+        </ul></div>
+      <div class="card"><h4><svg width="22" height="22" style="color:var(--lime)"><use href="#i-search"/></svg> Vision</h4>
+        <ul>
+          <li>An experienced security and management team able to help with every aspect of security preparation</li>
+          <li>Trained, professional, courteous staff for all types of security</li>
+          <li>Every site a success, with minimal concerns for our clients</li>
+        </ul></div>
+      <div class="card"><h4><svg width="22" height="22" style="color:var(--lime)"><use href="#i-star"/></svg> Values</h4>
+        <p>We are passionate about security and safety. We stand behind the value of our services and never compromise on the safety of lives and property.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="section ops" id="team">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Talk to the right person</span>
+      <h2>Our management team</h2>
+    </div>
+    <div class="team reveal">
+      <div class="person"><div class="av">AN</div><h4>Aneshree Naicker</h4><div class="role">Director · Admin &amp; Accounts</div>
+        <a href="tel:+27736218177"><svg><use href="#i-phone"/></svg>073 621 8177</a>
+        <a href="mailto:aneshree@nutechsecurity.co.za"><svg><use href="#i-mail"/></svg>aneshree@nutechsecurity.co.za</a></div>
+      <div class="person"><div class="av">UN</div><h4>Ugen Naicker</h4><div class="role">Director</div>
+        <a href="tel:+27833470735"><svg><use href="#i-phone"/></svg>083 347 0735</a>
+        <a href="mailto:ugen@nutechsecurity.co.za"><svg><use href="#i-mail"/></svg>ugen@nutechsecurity.co.za</a></div>
+      <div class="person"><div class="av">AN</div><h4>Arnold Naicker</h4><div class="role">Operations Manager</div>
+        <a href="tel:+27604704886"><svg><use href="#i-phone"/></svg>060 470 4886</a>
+        <a href="mailto:arnold@nutechsecurity.co.za"><svg><use href="#i-mail"/></svg>arnold@nutechsecurity.co.za</a></div>
+      <div class="person"><div class="av">JS</div><h4>Jeshona Sharma</h4><div class="role">Marketing &amp; General Queries</div>
+        <a href="tel:+27744915757"><svg><use href="#i-phone"/></svg>074 491 5757</a>
+        <a href="mailto:info@nutechsecurity.co.za"><svg><use href="#i-mail"/></svg>info@nutechsecurity.co.za</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Get protected</span>
+      <h2>Request a quote or security assessment</h2>
+      <p>Tell us about your site or need. A member of our team will come back to you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="control reveal">
+        <span class="eyebrow" style="color:#fff"><span class="dot"></span>&nbsp;Office / 24-Hour Control</span>
+        <h3>Need help right now?</h3>
+        <a class="num" href="tel:+27310545965">031 054 5965</a>
+        <p>Our control room is manned 24 hours a day, 7 days a week.</p>
+        <div class="btns">
+          <a href="tel:+27310545965" class="btn btn-lime"><svg><use href="#i-phone"/></svg> Call Control</a>
+          <a href="https://wa.me/27833470735" target="_blank" rel="noopener" class="btn btn-ghost"><svg><use href="#i-wa"/></svg> WhatsApp</a>
+          <a href="mailto:info@nutechsecurity.co.za" class="btn btn-ghost"><svg><use href="#i-mail"/></svg> Email</a>
+        </div>
+      </div>
+      <form id="quoteForm" class="reveal" novalidate>
+        <h3>Enquiry form</h3>
+        <p>Fill this in and send it to us by WhatsApp or email, whichever suits you.</p>
+        <div class="fields">
+          <div><label for="f-name">Full name</label><input id="f-name" required autocomplete="name"></div>
+          <div><label for="f-phone">Phone number</label><input id="f-phone" type="tel" required autocomplete="tel"></div>
+          <div><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email"></div>
+          <div><label for="f-service">Service needed</label>
+            <select id="f-service">
+              <option>Guarding (armed / unarmed)</option>
+              <option>Commercial security</option>
+              <option>Industrial / warehouse security</option>
+              <option>Residential security</option>
+              <option>VIP Close Protection</option>
+              <option>Asset in Transit</option>
+              <option>Cash in Transit</option>
+              <option>Investigations</option>
+              <option>Polygraph testing</option>
+              <option>Information security / debugging</option>
+              <option>Vehicle Tracking &amp; Recovery</option>
+              <option>CCTV &amp; gate automation</option>
+              <option>Alarm monitoring &amp; armed response</option>
+              <option>Other</option>
+            </select></div>
+          <div class="full"><label for="f-msg">Tell us about your site or need</label><textarea id="f-msg" placeholder="e.g. Warehouse in ..., 2 guards day and night, need access control"></textarea></div>
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn btn-lime" id="sendWa"><svg><use href="#i-wa"/></svg> Send via WhatsApp</button>
+          <button type="button" class="btn btn-ghost" id="sendMail"><svg><use href="#i-mail"/></svg> Send via Email</button>
+        </div>
+        <div class="err" id="formErr">Please add your name and phone number so we can reach you.</div>
+        <p class="form-note">Your details are only used to answer your enquiry.</p>
+      </form>
+    </div>
+    <div class="map-wrap reveal">
+      <div class="addr">
+        <h3>Find us</h3>
+        <div class="line"><svg><use href="#i-pin"/></svg><div><b>Nutech Investigations &amp; Security</b><br>Prospecton, Durban, 4133</div></div>
+        <div class="line"><svg><use href="#i-clock"/></svg><div>Open 24 hours, 7 days a week</div></div>
+        <div class="line"><svg><use href="#i-phone"/></svg><div><a href="tel:+27310545965">031 054 5965</a> (office &amp; control)</div></div>
+        <a class="btn btn-blue" style="margin-top:18px" href="https://www.google.com/maps/place/Nutech+Investigations+%26+Security/@-30.002217,30.930679,17z/data=!4m6!3m5!1s0x1ef7ad0e2233db9d:0x7b6f731aadacf24c!8m2!3d-30.002217!4d30.930679" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg> Get directions</a>
+      </div>
+      <iframe title="Map showing Nutech Investigations &amp; Security in Prospecton, Durban" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=-30.002217,30.930679&amp;z=16&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div class="foot-brand">
+        <img src="assets/nutech-logo.png" alt="Nutech logo">
+        <p>Nutech Investigations &amp; Security (Pty) Ltd. PSIRA accredited, Black empowered, 60% black-female owned. Security as it should be.</p>
+      </div>
+      <div><h5>Services</h5><ul>
+        <li><a href="#services">Guarding</a></li><li><a href="#vip">VIP Protection</a></li><li><a href="#tracking">Vehicle Tracking</a></li><li><a href="#polygraph">Polygraphs</a></li><li><a href="#services">Investigations</a></li></ul></div>
+      <div><h5>Company</h5><ul>
+        <li><a href="#about">About us</a></li><li><a href="#vetting">Vetting &amp; Training</a></li><li><a href="#operations">Operations</a></li><li><a href="#team">Management</a></li></ul></div>
+      <div><h5>24/7 Contact</h5><ul>
+        <li><a href="tel:+27310545965">031 054 5965</a></li>
+        <li><a href="tel:+27833470735">083 347 0735</a></li>
+        <li><a href="mailto:info@nutechsecurity.co.za">info@nutechsecurity.co.za</a></li>
+        <li>Prospecton, Durban, 4133</li></ul></div>
+    </div>
+    <div class="copy">
+      <span>© <span id="yr">2026</span> Nutech Investigations &amp; Security (Pty) Ltd. All rights reserved.</span>
+      <span>Website by TLC (Talent Learn Consult)</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/27833470735" target="_blank" rel="noopener" class="wa" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+// mobile menu
+const nav=document.getElementById('nav');
+document.getElementById('menuBtn').addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// preselect service from feature buttons
+document.querySelectorAll('[data-service]').forEach(b=>b.addEventListener('click',()=>{
+  const s=document.getElementById('f-service');const v=b.dataset.service.replace('&amp;','&');
+  [...s.options].forEach(o=>{if(o.text===v)s.value=o.text});
+}));
+// form -> WhatsApp / email
+function build(){
+  const g=id=>document.getElementById(id).value.trim();
+  const name=g('f-name'),phone=g('f-phone');
+  const err=document.getElementById('formErr');
+  if(!name||!phone){err.style.display='block';return null}
+  err.style.display='none';
+  return `Hi Nutech, I'd like a quote.\n\nName: ${name}\nPhone: ${phone}\nEmail: ${g('f-email')||'-'}\nService: ${g('f-service')}\n\n${g('f-msg')}`;
+}
+document.getElementById('sendWa').addEventListener('click',()=>{const t=build();if(t)window.open('https://wa.me/27833470735?text='+encodeURIComponent(t),'_blank')});
+document.getElementById('sendMail').addEventListener('click',()=>{const t=build();if(t)location.href='mailto:info@nutechsecurity.co.za?subject='+encodeURIComponent('Quote request - '+document.getElementById('f-service').value)+'&body='+encodeURIComponent(t)});
+</script>
+</body>
+</html>
