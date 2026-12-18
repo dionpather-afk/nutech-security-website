@@ -269,6 +269,13 @@ footer a:hover{color:var(--lime)}
 .addr .line:last-of-type{border:0}
 .addr svg{width:20px;height:20px;flex:none;color:var(--lime);margin-top:3px}
 
+/* sniper cursor (mouse devices only) */
+@media (hover:hover) and (pointer:fine){
+  html,body{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cg%20stroke%3D%22%23000%22%20stroke-opacity%3D%22.6%22%20stroke-width%3D%223.5%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%229%22/%3E%3Cpath%20d%3D%22M16%202v8M16%2022v8M2%2016h8M22%2016h8%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%233ee25a%22%20stroke-width%3D%221.6%22%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%229%22/%3E%3Cpath%20d%3D%22M16%202v8M16%2022v8M2%2016h8M22%2016h8%22/%3E%3C/g%3E%3C/g%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%221.6%22%20fill%3D%22%233ee25a%22/%3E%3C/svg%3E") 16 16,crosshair}
+  a,button,select,label,summary,[role=button],.card,.wa{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2240%22%20height%3D%2240%22%20viewBox%3D%220%200%2040%2040%22%3E%3Cg%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cg%20stroke%3D%22%23000%22%20stroke-opacity%3D%22.6%22%20stroke-width%3D%224%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2211%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%225%22/%3E%3Cpath%20d%3D%22M20%202v7M20%2031v7M2%2020h7M31%2020h7%22/%3E%3C/g%3E%3Cg%20stroke%3D%22%233ee25a%22%20stroke-width%3D%222%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%2211%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%225%22/%3E%3Cpath%20d%3D%22M20%202v7M20%2031v7M2%2020h7M31%2020h7%22/%3E%3C/g%3E%3C/g%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2220%22%20r%3D%222.4%22%20fill%3D%22%233ee25a%22/%3E%3C/svg%3E") 20 20,pointer}
+  input,textarea{cursor:text}
+}
+
 /* responsive */
 @media (max-width:1050px){
   .poly-grid,.map-wrap{grid-template-columns:1fr}
